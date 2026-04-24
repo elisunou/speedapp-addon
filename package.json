@@ -1,0 +1,17 @@
+{
+  "name": "stremio-speedapp",
+  "version": "1.0.0",
+  "description": "Stremio addon pentru SpeedApp.io — tracker privat românesc",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev":   "node index.js"
+  },
+  "dependencies": {
+    "express":       "^4.18.2",
+    "parse-torrent": "^9.1.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
