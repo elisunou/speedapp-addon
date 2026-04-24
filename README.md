@@ -55,3 +55,6 @@ npm install
 node index.js
 # Deschide http://localhost:7001
 ```
+
+## Donează 
+https://revolut.me/elisunou
